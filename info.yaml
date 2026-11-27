@@ -7,7 +7,7 @@ project:
   description: "FazyRV-ExoTiny by Meinhard Kissich (Apache-2.0) with CHUNKSIZE = 2; flow run for area and power only, not for submission"
   language: "Verilog"
   clock_hz: 20000000
-  tiles: "2x2"
+  tiles: "3x2"
   top_module: "tt_um_fazyrv_exotiny_cs2"
   source_files:
     - "fazyrv_exotiny_cs2.v"
