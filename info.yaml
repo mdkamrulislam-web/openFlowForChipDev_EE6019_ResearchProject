@@ -1,17 +1,16 @@
 # For a later submission, replace 'student' in top_module with your GitHub username.
 # Make the same module-name change in src/project.v and test/tb.v.
 project:
-  title: "8-bit shift register"
+  title: "FazyRV-ExoTiny, 4-bit datapath (width study)"
   author: "Your name"
   discord: ""
-  description: "Stores the last eight enabled serial input bits"
+  description: "FazyRV-ExoTiny by Meinhard Kissich (Apache-2.0) with CHUNKSIZE = 4; flow run for area and power only, not for submission"
   language: "Verilog"
-  clock_hz: 50000000
-  tiles: "1x1"
-  top_module: "tt_um_student_shift_register"
+  clock_hz: 20000000
+  tiles: "2x2"
+  top_module: "tt_um_fazyrv_exotiny_cs4"
   source_files:
-    - "project.v"
-    - "shift_register.v"
+    - "fazyrv_exotiny_cs4.v"
 
 pinout:
   ui[0]: "serial_in"
